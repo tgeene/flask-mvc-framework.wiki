@@ -1,5 +1,3 @@
-# Getting Started with FMF
-
 ## Step 1: Download the Framework
 
 	git clone git@github.com:tgeene/flask-mvc-framework.git
