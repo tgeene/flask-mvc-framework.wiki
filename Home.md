@@ -1,0 +1,1 @@
+# Welcome to the Flask base Python MVC Framework wiki!
