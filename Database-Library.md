@@ -1,6 +1,6 @@
 Database Config File: `/application/config/database.py`
 
-Example Database Config:
+Example MongoDB Config:
 
     db_config = {
         'driver': 'mongodb',
@@ -11,5 +11,17 @@ Example Database Config:
         'username': '',
         'password': ''
     }
+
+Example MySQL Config:
+
+	db_config = {
+		'driver': 'mysql',
+		'host': '127.0.0.1',
+		'port': 3306,
+		'database': 'flask_mvc_framework',
+		'authorize': True,  # ignore for mysql
+		'username': 'tester',
+		'password': 'password'
+	}
 
 Initiate DB: `from application.libraries.database import db`
