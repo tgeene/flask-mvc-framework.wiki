@@ -4,7 +4,11 @@
 	cd flask-mvc-framework
 	pip install -r requirements.txt
 
-## Step 2: Running the App
+## Step 2: Installing Other Requirements
+
+[Libraries](https://github.com/tgeene/flask-mvc-framework/wiki/Available-Libraries)
+
+## Step 3: Running the App
 
 Windows
 
