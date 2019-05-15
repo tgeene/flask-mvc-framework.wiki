@@ -10,10 +10,4 @@
 
 ## Step 3: Running the App
 
-Windows
-
-    flask run
-
-Linux
-
-	FLASK_APP=app.py flask run
+    python app.py
