@@ -1,5 +1,11 @@
 Database Config File: `/application/config/database.py`
 
+Initiate DB: `from application.libraries.database import db`
+
+Install PyMongo:
+
+    pip install pymongo
+
 Example MongoDB Config:
 
     db_config = {
@@ -12,6 +18,10 @@ Example MongoDB Config:
         'password': ''
     }
 
+Install PyMySQL:
+
+    pip install pymysql
+
 Example MySQL Config:
 
 	db_config = {
@@ -23,5 +33,3 @@ Example MySQL Config:
 		'username': 'tester',
 		'password': 'password'
 	}
-
-Initiate DB: `from application.libraries.database import db`
