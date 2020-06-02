@@ -32,7 +32,7 @@ Call Library: `from application.libraries.form_validation import form_validation
 |Valid Email|valid_email|
 |Valid URL|valid_url|
 
-## Example
+### Example
 
 	form_validation.add_field('email', "Email", 'required')
 	form_validation.add_field('password', "Password", 'required')
