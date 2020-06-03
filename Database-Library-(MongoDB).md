@@ -1,8 +1,10 @@
-Install PyMongo:
+## Using MongoDB
+
+Install Nessicary Requirements:
 
     pip install pymongo
 
-Example MongoDB Config:
+Example Config:
 
     db_config = {
         'driver': 'mongodb',
@@ -13,3 +15,13 @@ Example MongoDB Config:
         'username': '',
         'password': ''
     }
+
+### Example Usage
+
+	insert = {
+		'example_field_1': "test string",
+		'example_field_2': 3,
+		'example_field_3: False
+	}
+	insert = database_helper.clean_dict(insert)
+	insert_id = db.insert_one('example_db_table', insert)
