@@ -22,6 +22,7 @@ Call Library: `from application.libraries.form_validation import form_validation
 |Less Than|less_than[8]|
 |Less Than/Equal To|less_than_equal_to[8]|
 |In List|in_list[red,blue,green]|
+|In Database|in_db[table.field]|
 |Letters Only|alpha|
 |Letters, Dashes, & Underscores Only|alpha_dash|
 |Letters & Numbers Only|alpha_numeric|
