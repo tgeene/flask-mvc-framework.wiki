@@ -1,8 +1,10 @@
-Install PyMySQL:
+## Using MySQL
+
+Install Nessicary Requirements:
 
     pip install pymysql
 
-Example MySQL Config:
+Example Config:
 
 	db_config = {
 		'driver': 'mysql',
@@ -13,3 +15,13 @@ Example MySQL Config:
 		'username': 'tester',
 		'password': 'password'
 	}
+
+### Example Usage
+
+	insert = {
+		'example_field_1': "test string",
+		'example_field_2': 3,
+		'example_field_3: False
+	}
+	insert = database_helper.clean_dict(insert)
+	insert_id = db.insert_one('example_db_table', insert)
