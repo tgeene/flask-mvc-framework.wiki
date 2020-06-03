@@ -15,4 +15,9 @@ Call Helper: `from application.libraries.database import database_helper`
 
 ### Example Usage
 
+	insert = {
+		'example_field_1': "test string",
+		'example_field_2': 3,
+		'example_field_3: False
+	}
 	insert = database_helper.clean_dict(insert)
