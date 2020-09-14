@@ -36,7 +36,7 @@ Example Config:
 |Get Record Count|db.get_count(table_name='', where_obj={})|
 |Get by Aggregate|db.aggregate(collection_name='', pipeline=[], options={})|
 |Insert One Record|db.insert_one(table_name='', data_obj={})|
-|Insert Multiple Records|insert_many(table_name='', data_obj=[])|
+|Insert Multiple Records|db.insert_many(table_name='', data_obj=[])|
 |Update Record(s)|db.update(table_name='', where_obj={}, data_obj={})|
 |Delete One Record|db.delete_one(table_name='', where_obj={})|
 |Delete Multiple Records|db.delete_many(table_name='', where_obj={})|
