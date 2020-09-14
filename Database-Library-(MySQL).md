@@ -3,6 +3,7 @@
 Install Nessicary Requirements:
 
     pip install pymysql
+    pip install cryptography
 
 Example Config:
 
