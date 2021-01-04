@@ -1,3 +1,5 @@
+**THIS PAGE IS CURRENTLY OUT OF DATE**
+
 Site Config File: `/application/config/site.py`
 
 Example Site Config:
