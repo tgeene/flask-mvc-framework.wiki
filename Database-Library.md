@@ -1,3 +1,5 @@
+**THIS PAGE IS CURRENTLY OUT OF DATE**
+
 ## Initiating
 
 Database Config File: `/application/config/database.py`
