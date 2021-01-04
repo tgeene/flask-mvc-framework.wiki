@@ -1,3 +1,5 @@
+**THIS PAGE IS CURRENTLY OUT OF DATE**
+
 ## Using MySQL
 
 Install Nessicary Requirements:
